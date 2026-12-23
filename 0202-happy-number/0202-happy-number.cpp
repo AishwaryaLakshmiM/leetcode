@@ -8,7 +8,7 @@ public:
             seen.insert(n);
             int sum = 0;
             while(n > 0) {
-                int digit = n % 10;  // Corrected line
+                int digit = n % 10;  
                 sum += digit * digit;
                 n /= 10;
             }
